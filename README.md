@@ -28,33 +28,5 @@ const pavithira = {
 };
 ```
 
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,kotlin,cpp,python&perline=6" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,spring,androidstudio,mysql&perline=6" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,idea&perline=6" alt="Tools" />
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pavithira-R&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&ring_color=7c3aed" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithira-R&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pavithira-R&hide_border=true&background=0d1117&ring=7c3aed&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=a78bfa&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pavithira-R/Pavithira-R/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Pavithira-R/Pavithira-R/output/snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
-
 <!-- Footer banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=110&section=footer" width="100%" alt="" />
