@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/Pavithira-R">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Pavithira+%E2%9C%A8;BSc+MIT%2FIT+%40+University+of+Kelaniya;I+build+web%2C+mobile+%26+game+projects;Clean+design.+Efficient+code.+Creative+ideas." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Pavithira+%E2%9C%A8;BSc.+IT+%40+University+of+Kelaniya;I+build+web%2C+mobile+%26+game+projects;Clean+design.+Efficient+code.+Creative+ideas." alt="Typing intro" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ```ts
 const pavithira = {
-  studying:   "BSc. MIT/IT @ University of Kelaniya",
+  studying:   "BSc. IT @ University of Kelaniya",
   focus:      ["Full-Stack Web", "Mobile Apps", "Game Dev"],
   building:   "UniMart — a campus marketplace (Spring Boot + React)",
   learning:   ["System Design", "Cloud & DevOps"],
