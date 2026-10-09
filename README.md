@@ -36,35 +36,6 @@ const pavithira = {
   <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,idea&perline=6" alt="Tools" />
 </p>
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pavithira-R/UniMart-Backend-">🛒 UniMart</a></h3>
-      <p>A full-stack university marketplace — Spring Boot + MySQL backend with a React, Vite &amp; Tailwind frontend, containerised with Docker.</p>
-      <p>
-        <a href="https://github.com/Pavithira-R/UniMart-Backend-">Backend</a> ·
-        <a href="https://github.com/Pavithira-R/UniMart-Frontend-">Frontend</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pavithira-R/dodge-and-collect">🎮 Dodge &amp; Collect</a></h3>
-      <p>A 2D top-down arcade game in C++ with raylib — dodge enemies, collect stars, 3 levels, lives, sound and fullscreen support.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pavithira-R/eventhub-mobile-app">📅 EventHub</a></h3>
-      <p>A cross-platform event mobile app built with React Native, Expo and TypeScript.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pavithira-R/Geofence-Alert-">📍 Geofence Alert</a></h3>
-      <p>A native Android app in Kotlin that triggers alerts when you enter or leave a location.</p>
-    </td>
-  </tr>
-</table>
-
 ## 📊 GitHub Stats
 
 <p align="center">
