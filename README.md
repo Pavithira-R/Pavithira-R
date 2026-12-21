@@ -22,10 +22,11 @@ const pavithira = {
   role:       "Full-Stack Developer",
   studying:   "BSc. IT @ University of Kelaniya",
   stack: {
-    backend:  ["Java", "Spring Boot", "Node.js", "Express"],
-    frontend: ["JavaScript", "TypeScript", "React", "Next.js"],
-    database: ["MySQL", "PostgreSQL", "Firebase"],
-    cloud:    ["Docker", "AWS", "Azure"],
+    backend:  ["Java", "Spring Boot", "Spring Security", "JWT", "Node.js", "Express", "Prisma", "REST APIs"],
+    frontend: ["JavaScript", "TypeScript", "React", "Next.js", "Vite"],
+    database: ["MySQL", "PostgreSQL", "Supabase", "Firebase"],
+    devops:   ["Docker", "AWS", "Azure", "Linux", "GitHub Actions", "Terraform", "Vercel", "Netlify"],
+    tools:    ["Maven", "Gradle", "Postman", "Figma", "Jira", "VS Code", "IntelliJ IDEA"],
   },
   management: ["Team Leadership", "Requirements Gathering", "SRS & Use Case Documentation"],
   building:   "UniMart: a campus marketplace (Spring Boot + React)",
@@ -39,19 +40,29 @@ const pavithira = {
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Backend: Java, Spring Boot, Node.js, Express" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,prisma" alt="Backend: Java, Spring Boot, Node.js, Express, Prisma" />
+
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/REST_APIs-064e3b?style=for-the-badge" alt="REST APIs" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css" alt="Frontend: JavaScript, TypeScript, React, Next.js, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,html,css" alt="Frontend: JavaScript, TypeScript, React, Next.js, Vite, HTML, CSS" />
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase" alt="Databases: MySQL, PostgreSQL, Firebase" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase" alt="Databases: MySQL, PostgreSQL, Supabase, Firebase" />
 
-**Cloud, DevOps & Tools**
+**Cloud & DevOps**
 
-<img src="https://skillicons.dev/icons?i=docker,aws,azure,git,github" alt="Cloud, DevOps and tools: Docker, AWS, Azure, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=docker,aws,azure,linux,githubactions,terraform,vercel,netlify" alt="Cloud and DevOps: Docker, AWS, Azure, Linux, GitHub Actions, Terraform, Vercel, Netlify" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,postman,figma,vscode,idea" alt="Tools: Git, GitHub, Maven, Gradle, Postman, Figma, VS Code, IntelliJ IDEA" />
+
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 
 ## 📊 GitHub Stats
 
