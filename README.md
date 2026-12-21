@@ -1,32 +1,68 @@
 <!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=Pavithira%20Rajkumar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Pavithira Rajkumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:34d399&height=200&section=header&text=Pavithira%20Rajkumar&fontSize=48&fontColor=ecfdf5&fontAlignY=36&desc=Building%20Apps%2C%20Exploring%20Cloud%20%26%20DevOps%20%E2%98%81%EF%B8%8F&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Pavithira Rajkumar" />
 
 <p align="center">
   <a href="https://github.com/Pavithira-R">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Pavithira+%E2%9C%A8;BSc.+IT+%40+University+of+Kelaniya;I+build+web%2C+mobile+%26+game+projects;Clean+design.+Efficient+code.+Creative+ideas." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Pavithira+%F0%9F%8C%BF;BSc.+IT+undergrad+%40+University+of+Kelaniya;Full-stack+with+Spring+Boot+%2B+React;Leading+teams+from+requirements+to+release;Exploring+Cloud+%26+DevOps+%E2%98%81%EF%B8%8F" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pavithira-rajkumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Pavithira-R?tab=repositories"><img src="https://img.shields.io/badge/Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Pavithira-R&label=Profile%20Views&color=06b6d4&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/Pavithira-R?tab=repositories"><img src="https://img.shields.io/badge/Projects-064e3b?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Pavithira-R&label=Profile%20Views&color=34d399&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
-## 🌸 About Me
+## 🌿 About Me
 
 ```ts
 const pavithira = {
+  role:       "Full-Stack Developer",
   studying:   "BSc. IT @ University of Kelaniya",
-  focus:      ["Full-Stack Web", "Mobile Apps", "Game Dev"],
-  building:   "UniMart — a campus marketplace (Spring Boot + React)",
-  learning:   ["System Design", "Cloud & DevOps"],
+  stack: {
+    backend:  ["Java", "Spring Boot", "Node.js", "Express"],
+    frontend: ["JavaScript", "TypeScript", "React", "Next.js"],
+    database: ["MySQL", "PostgreSQL", "Firebase"],
+    cloud:    ["Docker", "AWS", "Azure"],
+  },
+  management: ["Team Leadership", "Requirements Gathering", "SRS & Use Case Documentation"],
+  building:   "UniMart: a campus marketplace (Spring Boot + React)",
+  exploring:  ["Cloud", "DevOps", "System Design"],
   openTo:     ["Internships", "Collaborations", "Hackathons"],
   motto:      "Clean design, efficient code, creative solutions.",
 };
 ```
 
+## 🛠️ Tech Stack
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Backend: Java, Spring Boot, Node.js, Express" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css" alt="Frontend: JavaScript, TypeScript, React, Next.js, HTML, CSS" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase" alt="Databases: MySQL, PostgreSQL, Firebase" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,azure,git,github" alt="Cloud, DevOps and tools: Docker, AWS, Azure, Git, GitHub" />
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pavithira-R&show_icons=true&hide_border=true&rank_icon=github&bg_color=064e3b&title_color=34d399&icon_color=34d399&text_color=d1fae5" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithira-R&layout=compact&langs_count=6&hide_border=true&bg_color=064e3b&title_color=34d399&text_color=d1fae5" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pavithira-R&hide_border=true&background=064e3b&ring=34d399&fire=34d399&stroke=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=34d399&sideLabels=34d399&dates=a7f3d0" alt="GitHub streak" />
+</p>
+
 <!-- Footer banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:064e3b&height=110&section=footer" width="100%" alt="" />
